@@ -1,6 +1,6 @@
 {
  "_note": "Amazon product image LINKS only. No image bytes are stored. Entries expire 24h after fetched_at per the Associates Operating Agreement; the render component falls back to a branded placeholder once stale.",
- "fetched_at": "2026-11-30T09:17:37+00:00",
+ "fetched_at": "2026-11-30T21:17:39+00:00",
  "ttl_hours": 24,
  "partner_tag": "printlog3d-20",
  "items": {
@@ -145,7 +145,7 @@
    ]
   },
   "B01I5Y2DG6": {
-   "title": "\"Dry & Dry\" [1 Quart] Premium Orange Indicating Silica Gel Desiccant Beads(Industry Standard 3-5 mm) - Rechargeable Silica Gel Beads(2 LBS)",
+   "title": "Dry & Dry [1 Quart] Premium Orange Indicating Silica Gel Desiccant Beads(Industry Standard 3-5 mm) - Rechargeable Silica Gel Beads(2 LBS) Moisture Absorbers",
    "primary": {
     "url": "https://m.media-amazon.com/images/I/41+x9Ed5CUL._SL500_.jpg",
     "width": 409,
@@ -558,7 +558,7 @@
      "height": 500
     },
     {
-     "url": "https://m.media-amazon.com/images/I/41r8ssF6lGL._SL500_.jpg",
+     "url": "https://m.media-amazon.com/images/I/41bj4xebteL._SL500_.jpg",
      "width": 400,
      "height": 500
     }
