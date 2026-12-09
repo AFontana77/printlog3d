@@ -1,6 +1,6 @@
 {
  "_note": "Amazon product image LINKS only. No image bytes are stored. Entries expire 24h after fetched_at per the Associates Operating Agreement; the render component falls back to a branded placeholder once stale.",
- "fetched_at": "2026-12-08T21:17:37+00:00",
+ "fetched_at": "2026-12-09T09:17:36+00:00",
  "ttl_hours": 24,
  "partner_tag": "printlog3d-20",
  "items": {
@@ -175,7 +175,7 @@
    ]
   },
   "B01L2XR4P2": {
-   "title": "AFA Tooling Deburring Tool, 11 M2 HSS Blades, CNC Anodized Aluminum Handle | Built for 3D printing, metal, PVC, copper, resin and plastic; 360-degree rotation reaches edges, cross bores and recesses",
+   "title": "AFA Tooling Deburring Tool, 11 M2 HSS Blades, CNC Anodized Aluminum Handle | Built for 3D Printing, Metal, PVC, Copper, Resin and Plastic; 360-degree Rotation reaches Edges, Cross bores and recesses",
    "primary": {
     "url": "https://m.media-amazon.com/images/I/41GZFi3DOjL._SL500_.jpg",
     "width": 500,
