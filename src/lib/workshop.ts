@@ -779,52 +779,43 @@ export const WORKSHOP: WorkshopResource[] = [
     heading: 'The best glue for 3D printed parts, by material',
     metaTitle: 'Best glue for 3D prints: what actually bonds PLA, PETG and ABS',
     metaDescription:
-      'Cyanoacrylate for most jobs, epoxy where the joint carries load or needs filling, and solvent welding for ABS and ASA only. Which adhesive suits which plastic, and how to prepare a printed face so it holds.',
+      'Choose glue for PLA, PETG or flexible parts. Check joint fit, compare cure times and try the bond on a scrap print first.',
     lede:
-      'Cyanoacrylate handles most printed joints, epoxy is the choice where the joint carries load or the faces do not meet cleanly, and solvent welding genuinely fuses ABS and ASA rather than gluing them. The plastic decides which of the three you reach for, and the surface preparation decides whether it holds.',
+      'For a close-fitting PLA model, start with a cyanoacrylate glue labeled for the plastic. For a gap, check a gap-filling epoxy. For PETG or a flexible print, verify the exact material on the label and try scrap pieces first.',
     sections: [
       {
-        heading: 'Match the adhesive to the plastic',
+        heading: 'Can I use the same glue for PLA and PETG?',
         body: [
-          'Cyanoacrylate, plain superglue, bonds PLA, ABS, ASA and the composite variants of each without ceremony. It is fast, it is strong in shear, and it is brittle under impact. For most brackets, figures and repairs it is the right answer.',
-          'PETG is a poorer host. It has a smoother, lower-energy surface than PLA and cyanoacrylate can sit on it rather than grip. Keying the faces with sandpaper first makes more difference on PETG than on anything else, and epoxy is the more reliable choice when the joint matters.',
-          'TPU and the flexibles need an adhesive that stays flexible. A rigid bond on a part designed to bend simply moves the failure to the edge of the glue line, and it will fail there on the first flex.',
+          'Only if the product suits both plastics. Two spools can have different blends and coatings. Make two small test tabs from the same spool, with the same face against the print bed as your part.',
+          'Fit the tabs together dry. If they rock, fix the fit before you add glue. Follow the label for surface prep, protection and full cure time. Keep the parts still while they cure.',
         ],
       },
       {
-        heading: 'Epoxy where the joint has a job to do',
+        heading: 'Why did the joint come apart?',
         body: [
-          'Two-part epoxy is slower and messier and it is what you want when the joint is structural, when the faces do not meet perfectly, or when you need working time to align parts. It fills gaps that cyanoacrylate cannot bridge, and it stays tougher under impact.',
-          'Printed faces are rarely as flat as they look, particularly on a face that was against supports. Epoxy is forgiving of that in a way a thin adhesive is not.',
+          'Look at what broke. If glue came away cleanly from one face, check the material match and surface prep. If the plastic split along a layer, look at print direction and wall strength before switching glues.',
+          'A joint that feels firm can still be curing. Check the full cure time on the label before handling the piece as a finished model.',
         ],
       },
       {
-        heading: 'Solvent welding is a different thing entirely',
+        heading: 'What if the part bends or has to carry weight?',
         body: [
-          'Acetone dissolves ABS and ASA. Applied to two mating faces it softens both, and as it evaporates the plastic re-forms as one piece. That is a weld, not a bond, and it is stronger than any adhesive joint you will make in those materials.',
-          'It only works on plastics the solvent attacks. PLA, PETG and the nylons do not solvent weld with acetone, and attempting it produces a wet part and nothing else. Do not extrapolate the technique across materials.',
-          'Acetone is flammable and its vapour needs ventilation. This is a job for open air or an extracted space, not a closed room.',
-        ],
-      },
-      {
-        heading: 'Prepare the faces, and design the joint',
-        body: [
-          'Key both faces with sandpaper and clean off the dust. A printed surface looks rough but its ridges run in one direction, and adhesive keys far better into a randomly scratched face than into parallel layer lines.',
-          'Where you control the model, give the joint some help: a lip, a peg, a recess, anything that locates the parts and adds bonded area. Adhesive is much better in shear than in peel, and a flat butt joint between two printed faces is the weakest arrangement available.',
+          'For a flexible toy or cover, check whether the glue stays flexible after it cures. For a display model, a locating pin or lip can help the halves stay aligned.',
+          'A scrap test cannot certify a load rating. Do not rely on a hobby repair where failure could injure someone.',
         ],
       },
     ],
     gear: [
       {
         category: 'Cyanoacrylate adhesive',
-        requirement: 'Thin or medium viscosity, with an accelerator',
-        why: 'The default for printed joints. An accelerator matters on PETG and on large faces, where the glue would otherwise skin before it grips.',
+        requirement: 'Check the exact plastic and working time',
+        why: 'For closely fitted pieces. Check the label before adding an accelerator.',
         searchTerms: 'cyanoacrylate super glue accelerator kit',
       },
       {
         category: 'Two-part epoxy',
         requirement: 'Five-minute or slower, gap filling',
-        why: 'For joints that carry load or faces that do not meet cleanly. The slower cure buys alignment time that superglue does not give you.',
+        why: 'Check the stated gap limit and working time before aligning the pieces.',
         searchTerms: 'two part epoxy adhesive syringe',
       },
     ],
@@ -832,22 +823,15 @@ export const WORKSHOP: WorkshopResource[] = [
       {
         question: 'What is the best glue for 3D printed parts?',
         answer:
-          'Cyanoacrylate for most joints in PLA, ABS and ASA. Two-part epoxy where the joint carries load or the faces do not meet cleanly. For ABS and ASA specifically, acetone solvent welding is stronger than either.',
+          'Match the glue to the plastic and the fit. Start with a compatible cyanoacrylate for close joints or a gap-filling epoxy for uneven model parts.',
       },
       {
-        question: 'How do you glue PLA?',
-        answer:
-          'Cyanoacrylate bonds PLA well. Key both faces with sandpaper, clean off the dust, and use epoxy instead if the joint is structural. PLA does not solvent weld with acetone.',
+        question: 'Can I glue PETG?',
+        answer: 'Look for a product that lists PETG. Try it on a separate print from the same spool and allow the full cure time.',
       },
       {
-        question: 'Can you glue PETG?',
-        answer:
-          'Yes, but it is harder than PLA because the surface is smoother and lower energy. Sand both faces first, use an accelerator with cyanoacrylate, or choose epoxy where the joint matters.',
-      },
-      {
-        question: 'Does acetone weld 3D printed parts?',
-        answer:
-          'On ABS and ASA, yes. It dissolves the surface of both faces so they re-form as one piece, which is stronger than an adhesive joint. It does nothing useful on PLA, PETG or nylon.',
+        question: 'How long should I wait before moving a glued print?',
+        answer: 'Follow the handling and cure times on your glue. They can differ. A quick initial grip does not mean the bond has fully cured.',
       },
     ],
     relatedMaterials: ['pla', 'petg', 'abs', 'asa', 'tpu'],

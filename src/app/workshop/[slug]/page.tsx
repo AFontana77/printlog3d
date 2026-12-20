@@ -136,6 +136,7 @@ export default async function WorkshopResourcePage({
 
         <article className="py-12 px-6" style={{ background: 'var(--surface-0)' }}>
           <div className="max-w-3xl mx-auto">
+            {r.slug==="gluing-3d-printed-parts" && <p className="mb-6">For examples of joint design and glue types, see <a className="underline" href="https://blog.prusa3d.com/the-great-guide-to-gluing-and-assembling-3d-prints_44908/">Prusa’s assembly guide</a>. Check the adhesive maker’s label for your exact plastic.</p>}
             {/* The sequence at the top, where it orients the reader before the
                 prose rather than illustrating it afterwards. */}
             {r.diagram && (
