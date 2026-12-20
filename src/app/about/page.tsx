@@ -179,7 +179,7 @@ export default function AboutPage() {
               Amazon links, and one service we own
             </h2>
             <p style={bodyStyle} className="text-base mb-4">
-              Some links on this site go to Amazon. As an Amazon Associate we earn from qualifying
+              Some links on this site go to Amazon. As an Amazon Associate I earn from qualifying
               purchases. That costs you nothing extra.
             </p>
             <p style={bodyStyle} className="text-base">

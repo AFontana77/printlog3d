@@ -214,7 +214,7 @@ export default function EditorialPolicyPage() {
                 </table>
               </div>
               <p className="mt-4" style={body}>
-                As an Amazon Associate we earn from qualifying purchases. That costs you nothing
+                As an Amazon Associate I earn from qualifying purchases. That costs you nothing
                 extra. Full detail is on the{' '}
                 <Link href="/disclosure" style={link} className="underline underline-offset-4">
                   disclosure page

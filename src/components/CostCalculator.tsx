@@ -136,7 +136,7 @@ export function CostCalculator({ spoolLinks = [] }: { spoolLinks?: SpoolLink[] }
                   </a>
                 </Fragment>
               ))}
-              . These are paid links. As an Amazon Associate we earn from qualifying purchases.
+              . These are paid links. As an Amazon Associate I earn from qualifying purchases.
             </p>
           ) : null}
         </Field>

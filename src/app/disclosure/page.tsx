@@ -79,7 +79,7 @@ export default function DisclosurePage() {
                 </ul>
                 {AMAZON.status === 'enrolled' && (
                   <p className="text-gray-700 leading-relaxed mb-4">
-                    As an Amazon Associate we earn from qualifying purchases.
+                    As an Amazon Associate I earn from qualifying purchases.
                   </p>
                 )}
                 <p className="text-gray-700 leading-relaxed">

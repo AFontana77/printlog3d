@@ -159,7 +159,7 @@ export function GearAdvice({
 
         {enrolled && (
           <p className="mt-4 text-xs text-gray-500">
-            As an Amazon Associate we earn from qualifying purchases. Links above are affiliate links,
+            As an Amazon Associate I earn from qualifying purchases. Links above are affiliate links,
             and using them costs you nothing extra.
           </p>
         )}
