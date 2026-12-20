@@ -1,3 +1,4 @@
+import BuyerTools from "../BuyerTools";
 import Link from 'next/link';
 import Image from 'next/image';
 import { SiteNav } from '@/components/layout/SiteNav';
@@ -295,6 +296,7 @@ export default function TroubleshootingPage() {
             </p>
           </div>
         </section>
+        <div className="mx-auto max-w-4xl px-6"><BuyerTools /></div>
 
         <section className="py-14 px-6" style={{ background: 'var(--surface-0)' }} aria-label="Problems while printing">
           <div className="max-w-4xl mx-auto">

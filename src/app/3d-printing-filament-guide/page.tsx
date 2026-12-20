@@ -1,3 +1,4 @@
+import BuyerTools from "../BuyerTools";
 import { SiteNav } from '@/components/layout/SiteNav';
 import { SiteFooter } from '@/components/layout/SiteFooter';
 import Link from 'next/link';
@@ -133,6 +134,7 @@ export default function FilamentGuidePage() {
           </div>
         </section>
 
+        <div className="mx-auto max-w-4xl px-6"><BuyerTools /></div>
         {/* Settings reference table */}
         <section aria-label="Filament settings reference table" className="py-20 px-6" style={{ background: 'var(--surface-0)' }}>
           <div className="max-w-5xl mx-auto">

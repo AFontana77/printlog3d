@@ -1,3 +1,4 @@
+import BuyerTools from "../BuyerTools";
 import { SiteNav } from '@/components/layout/SiteNav';
 import { SiteFooter } from '@/components/layout/SiteFooter';
 import { MATERIAL_PROFILES } from '@/lib/materials';
@@ -102,6 +103,7 @@ export default function MaterialsIndexPage() {
             </p>
           </div>
         </section>
+        <div className="mx-auto max-w-4xl px-6"><BuyerTools /></div>
 
         <section className="py-14 px-6 bg-white">
           <div className="max-w-5xl mx-auto">
