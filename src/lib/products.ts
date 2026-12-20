@@ -54,7 +54,7 @@ export const CLUSTERS: { id: GearCluster; title: string; why: string }[] = [
   { id: 'assembly', title: 'Assembly and joining', why: 'Printed threads strip and printed joints peel. Both have specific answers.' },
 ];
 
-export const PRODUCTS: Product[] = [
+const CATALOG: Product[] = [
   {
     asin: "B001AQEZ2W",
     name: 'Electronic digital caliper, 0-6 inch',
@@ -247,6 +247,9 @@ export const PRODUCTS: Product[] = [
     spec: 'Twin syringe meters both parts evenly, and five minutes is enough to align a joint',
   },
 ];
+
+// No offer for the exact glue kit on 2026-12-20. Keep the record for rechecks.
+export const PRODUCTS = CATALOG.filter((p) => p.asin !== "B0166FFCHS");
 
 /**
  * Verified filament, keyed by material slug.
