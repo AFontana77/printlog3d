@@ -128,6 +128,17 @@ export default function HomePage() {
           </div>
         </section>
 
+      <aside id="field-notes" style={{margin:"26px auto",width:"min(94%, 1080px)",padding:"18px 22px",background:"#fcfaf4",color:"#303841",borderLeft:"4px solid #303841",borderRadius:"4px 12px 12px 4px"}}>
+        <h2 style={{fontSize:"1.22rem",lineHeight:1.35,fontWeight:700,color:"inherit",margin:0}}>Track down a print issue</h2>
+        <div style={{display:"flex",flexWrap:"wrap",gap:"4px 22px",marginTop:8,fontSize:"1rem",fontWeight:600}}>
+          <Link href="/library#material-check" style={{color:"inherit",padding:"8px 0",textDecoration:"underline",textUnderlineOffset:4}}>Check your material</Link>
+          <Link href="/3d-printer-troubleshooting" style={{color:"inherit",padding:"8px 0",textDecoration:"underline",textUnderlineOffset:4}}>Trace a print issue</Link>
+          <Link href="/3d-printing-filament-guide" style={{color:"inherit",padding:"8px 0",textDecoration:"underline",textUnderlineOffset:4}}>Compare filament types</Link>
+          <a href="/field-notes.png" download style={{color:"inherit",padding:"8px 0",textDecoration:"underline",textUnderlineOffset:4}}>Download the checklist (PNG)</a>
+        </div>
+      </aside>
+
+
         {/*
           Intent gateway. Five things people arrive wanting to do, named as the
           job rather than as a section.
